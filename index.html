@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Adivina el Número - Poder Vidente</title>
+  <title>Adivina el Número - La Bruja Vidente</title>
   <style>
     * {
       box-sizing: border-box;
@@ -28,9 +28,9 @@
       backdrop-filter: blur(12px);
       border: 1px solid rgba(139, 92, 246, 0.35);
       border-radius: 20px;
-      padding: 36px 28px 30px;
+      padding: 28px 28px 30px;
       width: 100%;
-      max-width: 400px;
+      max-width: 410px;
       text-align: center;
       box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
     }
@@ -57,16 +57,23 @@
       background: rgba(139, 92, 246, 0.38);
     }
 
+    .witch-avatar {
+      width: 112px;
+      height: 112px;
+      margin: 0 auto 10px;
+      filter: drop-shadow(0 8px 18px rgba(168, 85, 247, 0.35));
+    }
+
     h1 {
-      font-size: 1.6rem;
-      margin-bottom: 8px;
+      font-size: 1.55rem;
+      margin-bottom: 6px;
       color: #e9d5ff;
     }
 
     .subtitle {
       font-size: 0.95rem;
       color: #c4b5fd;
-      margin-bottom: 22px;
+      margin-bottom: 18px;
     }
 
     .stats {
@@ -75,14 +82,14 @@
       padding: 6px 16px;
       border-radius: 999px;
       font-size: 0.9rem;
-      margin-bottom: 20px;
+      margin-bottom: 18px;
       border: 1px solid rgba(167, 139, 250, 0.3);
     }
 
     .input-group {
       display: flex;
       gap: 10px;
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
 
     input[type="number"] {
@@ -125,9 +132,9 @@
     }
 
     .respuesta {
-      min-height: 52px;
+      min-height: 54px;
       font-size: 1.05rem;
-      line-height: 1.45;
+      line-height: 1.4;
       color: #fde68a;
       white-space: pre-line;
       margin-bottom: 6px;
@@ -176,31 +183,32 @@
       background: linear-gradient(160deg, #2b164d 0%, #1b0f30 100%);
       border: 1px solid rgba(167, 139, 250, 0.5);
       border-radius: 20px;
-      padding: 28px 24px;
+      padding: 24px;
       width: 100%;
-      max-width: 360px;
+      max-width: 370px;
       text-align: center;
       box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
       animation: popIn 0.22s ease;
     }
 
-    .modal-icon {
-      font-size: 2.6rem;
-      margin-bottom: 10px;
+    .modal-witch {
+      width: 78px;
+      height: 78px;
+      margin: 0 auto 8px;
     }
 
     .modal h2 {
-      font-size: 1.35rem;
+      font-size: 1.3rem;
       color: #f5d0fe;
-      margin-bottom: 10px;
+      margin-bottom: 8px;
     }
 
     .modal p {
-      font-size: 0.98rem;
-      line-height: 1.5;
+      font-size: 0.96rem;
+      line-height: 1.45;
       color: #ede9fe;
       white-space: pre-line;
-      margin-bottom: 18px;
+      margin-bottom: 14px;
     }
 
     .modal-badge {
@@ -210,10 +218,10 @@
       color: #fde68a;
       border-radius: 12px;
       padding: 12px 14px;
-      font-size: 0.93rem;
+      font-size: 0.92rem;
       line-height: 1.45;
       white-space: pre-line;
-      margin-bottom: 22px;
+      margin-bottom: 20px;
       width: 100%;
     }
 
@@ -255,7 +263,32 @@
   <div class="card">
     <button id="btnSound" class="sound-toggle" title="Activar/Silenciar sonido" aria-label="Activar o silenciar sonido">🔊</button>
 
-    <h1>🔮 Poder Vidente</h1>
+    <!-- Ilustración SVG de Bruja Vidente -->
+    <svg class="witch-avatar" viewBox="0 0 120 120" aria-hidden="true">
+      <circle cx="60" cy="64" r="46" fill="#2c144f" stroke="#a855f7" stroke-width="2.5" />
+      <!-- Sombrero -->
+      <path d="M22 52 Q60 44 98 52 L70 14 Q62 8 56 18 Z" fill="#180b2e" stroke="#c084fc" stroke-width="2" />
+      <rect x="33" y="43" width="54" height="9" rx="3" fill="#8b5cf6" />
+      <rect x="54" y="43" width="12" height="9" rx="1.5" fill="#fbbf24" />
+      <!-- Cabello -->
+      <path d="M36 58 Q30 82 38 96 L82 96 Q90 82 84 58 Z" fill="#4c1d95" />
+      <!-- Rostro -->
+      <ellipse cx="60" cy="70" rx="20" ry="18" fill="#f5d0fe" />
+      <!-- Ojos -->
+      <circle cx="53" cy="68" r="2.8" fill="#1e1b4b" />
+      <circle cx="67" cy="68" r="2.8" fill="#1e1b4b" />
+      <circle cx="54" cy="67" r="1" fill="#ffffff" />
+      <circle cx="68" cy="67" r="1" fill="#ffffff" />
+      <!-- Rubor y sonrisa -->
+      <circle cx="47" cy="73" r="2.5" fill="#f472b6" opacity="0.6" />
+      <circle cx="73" cy="73" r="2.5" fill="#f472b6" opacity="0.6" />
+      <path d="M54 77 Q60 82 66 77" fill="none" stroke="#6b21a8" stroke-width="2.2" stroke-linecap="round" />
+      <!-- Estrellitas -->
+      <path d="M22 28 L24 33 L29 35 L24 37 L22 42 L20 37 L15 35 L20 33 Z" fill="#fde047" />
+      <path d="M97 74 L98.5 78 L102.5 79.5 L98.5 81 L97 85 L95.5 81 L91.5 79.5 L95.5 78 Z" fill="#38bdf8" />
+    </svg>
+
+    <h1>La Bruja Vidente</h1>
     <p class="subtitle">Estoy pensando en un número entre 1 y 100</p>
 
     <div class="stats">
@@ -284,13 +317,23 @@
   <!-- Modal de Victoria y Nivel de Magia -->
   <div id="modalOverlay" class="modal-overlay" role="dialog" aria-modal="true">
     <div class="modal">
-      <div class="modal-icon">✨</div>
-      <h2 id="modalTitle">¡Acertaste!</h2>
+      <svg class="modal-witch" viewBox="0 0 120 120" aria-hidden="true">
+        <circle cx="60" cy="64" r="46" fill="#2c144f" stroke="#fbbf24" stroke-width="3" />
+        <path d="M22 52 Q60 44 98 52 L70 14 Q62 8 56 18 Z" fill="#180b2e" stroke="#fde047" stroke-width="2" />
+        <rect x="33" y="43" width="54" height="9" rx="3" fill="#8b5cf6" />
+        <rect x="54" y="43" width="12" height="9" rx="1.5" fill="#fbbf24" />
+        <ellipse cx="60" cy="70" rx="20" ry="18" fill="#f5d0fe" />
+        <path d="M49 68 Q53 64 57 68" fill="none" stroke="#1e1b4b" stroke-width="2.4" stroke-linecap="round" />
+        <path d="M63 68 Q67 64 71 68" fill="none" stroke="#1e1b4b" stroke-width="2.4" stroke-linecap="round" />
+        <path d="M53 77 Q60 84 67 77" fill="none" stroke="#6b21a8" stroke-width="2.4" stroke-linecap="round" />
+      </svg>
+
+      <h2 id="modalTitle">Tu Nivel de Magia</h2>
       <p id="modalSubtitle"></p>
       <div id="modalBadge" class="modal-badge"></div>
       <div class="modal-actions">
         <button id="btnCerrarModal" class="btn-ghost">Cerrar</button>
-        <button id="btnJugarOtraVez" class="primary">Jugar otra vez</button>
+        <button id="btnJugarOtraVez" class="primary">Nuevo juego</button>
       </div>
     </div>
   </div>
@@ -313,7 +356,6 @@
     const btnCerrarModal = document.getElementById("btnCerrarModal");
     const btnJugarOtraVez = document.getElementById("btnJugarOtraVez");
 
-    // Sonidos sintetizados con Web Audio API (sin archivos externos)
     let audioCtx;
     function playTone(freq, duration, type = "sine", delay = 0) {
       if (!soundEnabled) return;
@@ -331,16 +373,14 @@
         gain.connect(audioCtx.destination);
         osc.start(audioCtx.currentTime + delay);
         osc.stop(audioCtx.currentTime + delay + duration);
-      } catch (e) {
-        // Si el navegador bloquea audio, sigue funcionando sin error
-      }
+      } catch (e) {}
     }
 
     function playWinSound() {
-      playTone(523.25, 0.25, "triangle", 0);     // Do
-      playTone(659.25, 0.25, "triangle", 0.12);  // Mi
-      playTone(783.99, 0.35, "triangle", 0.24);  // Sol
-      playTone(1046.5, 0.5, "sine", 0.38);       // Do alto
+      playTone(523.25, 0.25, "triangle", 0);
+      playTone(659.25, 0.25, "triangle", 0.12);
+      playTone(783.99, 0.35, "triangle", 0.24);
+      playTone(1046.5, 0.5, "sine", 0.38);
     }
 
     btnSound.addEventListener("click", () => {
@@ -362,16 +402,17 @@
       elTxtNum.focus();
     }
 
+    // Frases exactas de Form1.cs
     function obtenerMensajePorIntentos(intentos) {
       switch (true) {
         case intentos === 1:
-          return "¡Increíble!\nAdivinaste en el primer intento!!\n¡Eres VIDENTE NATURAL!";
+          return "¡Increíble!\n Adivinaste en el primer intento!!\n ¡Eres VIDENTE NATURAL!";
         case intentos === 2 || intentos === 3:
-          return "¡Excelente!\nAdivinaste en pocos intentos!\n¡Sigue activando tu PODER VIDENTE!";
+          return "¡Excelente!\n Adivinaste en pocos intentos!\n ¡Sigue activando tu PODER VIDENTE!";
         case intentos >= 4 && intentos <= 10:
-          return "¡Bien hecho!\nAdivinaste después de algunos intentos.\nPractica más tu Magia y tu Poder Vidente...";
+          return "¡Bien hecho!\n Adivinaste después de algunos intentos.\n Practica más tu Magia y tu Poder Vidente...";
         default:
-          return "¡Lo lograste! Finalmente encontraste el número,\naunque tomó varios intentos...\nsigue practicando, tienes magia...";
+          return "¡Lo lograste! Finalmente encontraste el número,\n aunque tomó varios intentos...\n sigue practicando, tienes magia...";
       }
     }
 
@@ -386,14 +427,13 @@
       const valor = elTxtNum.value.trim();
       const num = Number.parseInt(valor, 10);
 
-      // Validar número y rango 1 - 100 sin sumar intento
       if (valor === "" || Number.isNaN(num)) {
         mostrarError("Por favor, ingresa un número válido.");
         return;
       }
 
       if (num < 1 || num > 100) {
-        mostrarError("El número debe estar entre 1 y 100.");
+        mostrarError("Por favor, ingresa un número entre 1 y 100.");
         elTxtNum.value = "";
         return;
       }
@@ -403,12 +443,12 @@
       elIntento.textContent = intentos;
 
       if (num < numero) {
-        elRespuesta.textContent = "Estoy pensando en\nun número mayor...";
+        elRespuesta.textContent = "Estoy pensando en\n un número mayor...";
         playTone(340, 0.14, "sine");
         elTxtNum.value = "";
         elTxtNum.focus();
       } else if (num > numero) {
-        elRespuesta.textContent = "Estoy pensando en\nun número menor...";
+        elRespuesta.textContent = "Estoy pensando en\n un número menor...";
         playTone(290, 0.14, "sine");
         elTxtNum.value = "";
         elTxtNum.focus();
@@ -418,7 +458,7 @@
         elTxtNum.disabled = true;
         btnReiniciar.style.display = "block";
 
-        modalSubtitle.textContent = `Adivinaste el número ${numero} en ${intentos} ${intentos === 1 ? "intento" : "intentos"}.`;
+        modalSubtitle.textContent = `¡Acertaste!\n Adivinaste en ${intentos} intentos.`;
         modalBadge.textContent = obtenerMensajePorIntentos(intentos);
         modalOverlay.classList.add("active");
       }
@@ -443,7 +483,6 @@
       modalOverlay.classList.remove("active");
     });
 
-    // Cerrar modal haciendo clic fuera de la caja
     modalOverlay.addEventListener("click", (e) => {
       if (e.target === modalOverlay) {
         modalOverlay.classList.remove("active");
