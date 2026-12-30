@@ -11,9 +11,11 @@
   
 ## Despliegue 🪄
 
-* Ejecuta el juego de magia en https://juegomagiaweb.vercel.app/  🐇
+* Ejecuta el NUEVO juego de magia en https://juegomagiaweb.vercel.app/  🐇
   
 [![Website shields.io](https://img.shields.io/website-up-down-green-red/http/shields.io.svg)](http://shields.io/)
+
+<img width="482" height="507" alt="image" src="https://github.com/user-attachments/assets/2eb2b29b-fbfd-4a84-be6f-97745716fcac" />
 
 #
 ## Ejecutando las pruebas ⚙️
